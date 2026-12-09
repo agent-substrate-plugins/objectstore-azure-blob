@@ -364,3 +364,9 @@ blocks larger than 32 MiB, which are streamed rather than buffered.
 
 The import-boundary test rejects imports of substrate packages outside `api/`
 and `pkg/`.
+
+## Community
+
+Meetings, mailing list and chat are in the [community section of the main repository](https://github.com/agent-substrate/substrate#community).
+
+Participation in the Agent Substrate project is governed by the [CNCF Code of Conduct](https://github.com/cncf/foundation/blob/main/code-of-conduct.md).
